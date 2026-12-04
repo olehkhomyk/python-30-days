@@ -1,0 +1,8 @@
+This text will be written in a newly created file
+ This text has to be appended at the end
+ This text has to be appended at the end
+ This text has to be appended at the end
+ This text has to be appended at the end
+ This text has to be appended at the end
+ This text has to be appended at the end
+ This text has to be appended at the end
